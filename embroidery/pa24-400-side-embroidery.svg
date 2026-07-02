@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3000" height="1200" viewBox="0 0 3000 1200">
+  <title>Piper PA-24-400 embroidery side view</title>
+  <rect width="100%" height="100%" fill="white"/>
+  <g stroke="#111" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke-width="22" d="M 170 632
+      C 206 558 332 518 560 510
+      L 698 508
+      C 792 422 936 390 1148 380
+      L 1702 380
+      C 1920 386 2152 404 2380 438
+      L 2522 250
+      C 2558 208 2624 210 2660 250
+      L 2818 448
+      C 2860 494 2856 558 2798 592
+      C 2716 640 2572 654 2366 658
+      L 1960 664
+      C 1630 672 1326 700 1038 726
+      C 844 744 666 750 500 746
+      C 318 742 210 706 170 632 Z"/>
+
+    <path stroke-width="18" d="M 846 520 L 920 432 L 1140 420 L 1224 500 L 1072 540 L 876 540 Z"/>
+    <path stroke-width="18" d="M 1252 452 L 1530 456 L 1556 530 L 1278 534 Z"/>
+    <path stroke-width="18" d="M 1594 454 L 1750 458 L 1776 530 L 1620 534 Z"/>
+    <path stroke-width="18" d="M 1808 458 L 1926 462 L 1946 530 L 1828 534 Z"/>
+    <path stroke-width="18" d="M 988 614
+      C 1074 552 1192 528 1342 534
+      C 1450 540 1552 568 1632 616"/>
+    <path stroke-width="18" d="M 1144 698
+      C 1392 732 1636 774 1874 820"/>
+    <path stroke-width="18" d="M 1368 754
+      C 1782 820 2202 900 2612 936"/>
+
+    <path stroke-width="18" d="M 2380 446 L 2812 448"/>
+    <path stroke-width="18" d="M 2520 446 L 2676 220 L 2844 442"/>
+
+    <path stroke-width="18" d="M 154 540 L 154 722"/>
+    <path stroke-width="18" d="M 154 630 L 74 568"/>
+    <path stroke-width="18" d="M 154 630 L 82 694"/>
+    <path stroke-width="18" d="M 154 630 L 154 534"/>
+
+    <path stroke-width="18" d="M 714 682 L 674 786"/>
+    <path stroke-width="18" d="M 714 682 L 748 786"/>
+    <circle cx="714" cy="822" r="52" stroke-width="18"/>
+
+    <path stroke-width="18" d="M 1518 776 L 1512 878"/>
+    <circle cx="1512" cy="904" r="58" stroke-width="18"/>
+  </g>
+</svg>

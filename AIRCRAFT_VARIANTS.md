@@ -48,6 +48,7 @@ Simplification is allowed only where necessary for embroidery or small-format re
 ## Notes
 
 - The 1965 PA-24-260 transition aircraft is a two-window airframe and should not be drawn as a later three-window 260.
+- The PA-24-180 and PA-24-250 share the same early two-window three-view family in the service-manual reference and can use a combined side-profile source asset when no serial-specific distinction is being drawn.
 - The PA-24-260B and PA-24-260C are three-window aircraft and must remain visually distinct from the transition model.
 - The PA-24-400 must preserve its own nose and cowl proportions.
 - No winglets.
