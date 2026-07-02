@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3000" height="1200" viewBox="0 0 3000 1200">
+  <title>Piper PA-24-180 / PA-24-250 front view</title>
+  <rect width="100%" height="100%" fill="white"/>
+  <g stroke="#111" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke-width="16" d="M 192 694
+      C 426 658 686 626 990 590
+      C 1128 576 1238 558 1330 532
+      C 1408 510 1464 500 1500 500
+      C 1536 500 1592 510 1670 532
+      C 1762 558 1872 576 2010 590
+      C 2314 626 2574 658 2808 694"/>
+    <path stroke-width="10" d="M 190 716
+      C 420 688 686 660 1002 626
+      C 1138 612 1250 596 1344 576"/>
+    <path stroke-width="10" d="M 2810 716
+      C 2580 688 2314 660 1998 626
+      C 1862 612 1750 596 1656 576"/>
+
+    <path stroke-width="14" d="M 1230 520
+      C 1340 486 1430 468 1500 466
+      C 1570 468 1660 486 1770 520"/>
+    <path stroke-width="12" d="M 1322 564
+      C 1428 530 1482 520 1500 520
+      C 1518 520 1572 530 1678 564"/>
+
+    <path stroke-width="16" d="M 1390 452
+      C 1442 422 1478 408 1500 408
+      C 1522 408 1558 422 1610 452
+      C 1630 468 1644 492 1652 526
+      L 1670 662
+      C 1674 700 1674 740 1668 784
+      L 1648 996
+      L 1568 1058
+      L 1432 1058
+      L 1352 996
+      L 1332 784
+      C 1326 740 1326 700 1330 662
+      L 1348 526
+      C 1356 492 1370 468 1390 452 Z"/>
+    <path stroke-width="10" d="M 1500 412 L 1500 1052"/>
+    <path stroke-width="10" d="M 1360 648 L 1640 648"/>
+    <path stroke-width="10" d="M 1374 834 L 1626 834"/>
+
+    <path stroke-width="14" d="M 1418 624
+      C 1448 612 1476 606 1500 606
+      C 1524 606 1552 612 1582 624"/>
+    <path stroke-width="12" d="M 1428 690
+      C 1462 674 1486 668 1500 668
+      C 1514 668 1538 674 1572 690"/>
+    <path stroke-width="12" d="M 1436 738
+      C 1472 722 1492 718 1500 718
+      C 1508 718 1528 722 1564 738"/>
+
+    <path stroke-width="14" d="M 1418 1028
+      C 1464 1014 1492 1010 1500 1010
+      C 1508 1010 1536 1014 1582 1028"/>
+
+    <path stroke-width="16" d="M 1338 1050
+      C 1412 1094 1458 1118 1478 1120
+      C 1492 1122 1508 1122 1522 1120
+      C 1542 1118 1588 1094 1662 1050"/>
+
+    <path stroke-width="14" d="M 1246 686 L 1204 800"/>
+    <path stroke-width="14" d="M 1246 686 L 1284 800"/>
+    <path stroke-width="10" d="M 1198 808 L 1292 808"/>
+    <circle cx="1246" cy="846" r="52" stroke-width="12"/>
+    <circle cx="1246" cy="846" r="16" fill="#111"/>
+
+    <path stroke-width="14" d="M 1754 686 L 1716 800"/>
+    <path stroke-width="14" d="M 1754 686 L 1792 800"/>
+    <path stroke-width="10" d="M 1708 808 L 1802 808"/>
+    <circle cx="1754" cy="846" r="52" stroke-width="12"/>
+    <circle cx="1754" cy="846" r="16" fill="#111"/>
+
+    <path stroke-width="14" d="M 1500 1062 L 1500 1132"/>
+    <circle cx="1500" cy="1164" r="42" stroke-width="12"/>
+    <circle cx="1500" cy="1164" r="14" fill="#111"/>
+
+    <path stroke-width="14" d="M 1498 388 L 1498 214"/>
+    <path stroke-width="14" d="M 1498 590 L 1394 584"/>
+    <path stroke-width="14" d="M 1498 590 L 1602 584"/>
+
+    <path stroke-width="8" d="M 176 1058 L 2824 1058" opacity="0.45"/>
+  </g>
+</svg>
