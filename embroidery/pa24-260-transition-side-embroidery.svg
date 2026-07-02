@@ -21,12 +21,13 @@
     <path stroke-width="18" d="M 784 520 L 900 430 L 1116 418 L 1204 502 L 1070 534 L 842 536 Z"/>
     <path stroke-width="18" d="M 1228 452 L 1566 456 L 1602 528 L 1258 532 Z"/>
     <path stroke-width="18" d="M 1640 462 L 1746 466 L 1768 530 L 1660 532 Z"/>
-    <path stroke-width="18" d="M 946 614
-      C 1026 554 1144 530 1294 534
-      C 1398 540 1496 568 1564 612"/>
-    <path stroke-width="18" d="M 976 702
-      C 1214 716 1476 740 1766 774"/>
-    <path stroke-width="18" d="M 1508 756 L 2588 934"/>
+    <path stroke-width="18" d="M 952 614
+      C 1032 556 1148 532 1292 534
+      C 1396 540 1490 564 1558 608"/>
+    <path stroke-width="18" d="M 1092 698
+      C 1334 730 1580 774 1826 820"/>
+    <path stroke-width="18" d="M 1310 754
+      C 1726 820 2156 900 2602 936"/>
 
     <path stroke-width="18" d="M 2360 448 L 2808 450"/>
     <path stroke-width="18" d="M 2506 448 L 2660 250 L 2842 444"/>
@@ -40,7 +41,7 @@
     <path stroke-width="18" d="M 714 682 L 748 786"/>
     <circle cx="714" cy="822" r="52" stroke-width="18"/>
 
-    <path stroke-width="18" d="M 1456 774 L 1448 878"/>
-    <circle cx="1448" cy="904" r="58" stroke-width="18"/>
+    <path stroke-width="18" d="M 1484 778 L 1478 878"/>
+    <circle cx="1478" cy="904" r="58" stroke-width="18"/>
   </g>
 </svg>
