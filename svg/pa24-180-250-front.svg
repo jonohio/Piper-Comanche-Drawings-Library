@@ -1,76 +1,143 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="3000" height="1200" viewBox="0 0 3000 1200">
+<svg xmlns="http://www.w3.org/2000/svg" width="3000" height="1400" viewBox="0 0 3000 1400">
   <title>Piper PA-24-180 / PA-24-250 front view</title>
-  <rect width="100%" height="100%" fill="white"/>
-  <g stroke="#111" fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <path stroke-width="16" d="M 192 694
-      C 426 658 686 626 990 590
-      C 1128 576 1238 558 1330 532
-      C 1408 510 1464 500 1500 500
-      C 1536 500 1592 510 1670 532
-      C 1762 558 1872 576 2010 590
-      C 2314 626 2574 658 2808 694"/>
-    <path stroke-width="14" d="M 1230 520
-      C 1340 486 1430 468 1500 466
-      C 1570 468 1660 486 1770 520"/>
-    <path stroke-width="12" d="M 1296 558
-      C 1414 524 1480 514 1500 514
-      C 1520 514 1586 524 1704 558"/>
+  <rect width="3000" height="1400" fill="#fff"/>
+  <defs>
+    <path id="wing_half" d="M 1500 694
+      C 1396 690 1284 682 1160 670
+      C 970 652 766 636 548 622
+      C 430 614 334 608 262 608
+      C 236 608 222 616 222 630
+      C 222 644 236 652 264 654
+      C 340 658 440 666 566 678
+      C 786 698 994 716 1192 732
+      C 1304 740 1406 746 1500 748 Z"/>
+    <path id="fuselage_half" d="M 1500 334
+      L 1500 472
+      C 1476 470 1458 470 1438 472
+      C 1392 478 1356 502 1332 544
+      C 1310 584 1302 642 1304 716
+      C 1306 792 1314 878 1328 972
+      C 1336 1026 1360 1070 1402 1102
+      C 1428 1120 1460 1136 1500 1142 Z"/>
+    <path id="prop_blade" d="M 1490 690
+      C 1464 660 1438 624 1408 580
+      C 1352 500 1308 440 1270 392
+      C 1258 376 1244 372 1234 380
+      C 1224 388 1224 402 1234 418
+      C 1270 466 1310 524 1362 602
+      C 1390 646 1418 688 1450 726 Z"/>
+    <path id="spinner_half" d="M 1500 622
+      C 1470 622 1446 632 1430 650
+      C 1414 668 1408 694 1414 722
+      C 1422 758 1452 784 1500 790 Z"/>
+    <path id="windshield_half" d="M 1482 510
+      C 1446 510 1416 520 1396 540
+      C 1380 556 1370 580 1368 608
+      C 1400 594 1438 588 1482 590 Z"/>
+    <path id="inlet_half" d="M 1474 666
+      C 1440 656 1410 660 1388 678
+      C 1372 692 1366 714 1372 736
+      C 1384 760 1410 776 1440 778
+      C 1454 748 1462 710 1474 666 Z"/>
+    <path id="main_gear" d="M 1326 790
+      C 1308 820 1296 852 1290 884
+      C 1288 900 1284 914 1276 928
+      C 1264 950 1258 972 1258 1000
+      C 1258 1044 1276 1072 1300 1072
+      C 1324 1072 1342 1044 1342 1000
+      C 1342 972 1336 950 1324 928
+      C 1316 914 1312 900 1310 884
+      C 1306 852 1312 820 1326 790 Z"/>
+    <path id="nose_gear" d="M 1500 1112
+      C 1488 1136 1482 1162 1482 1188
+      C 1482 1232 1498 1258 1520 1258
+      C 1542 1258 1558 1232 1558 1188
+      C 1558 1162 1550 1136 1538 1112 Z"/>
+    <path id="cowl_detail_half" d="M 1488 618
+      C 1458 614 1430 618 1408 632
+      C 1388 644 1374 664 1366 690
+      C 1388 678 1410 674 1436 676
+      C 1454 678 1472 682 1488 690 Z"/>
+    <path id="wing_detail_half" d="M 1496 708
+      C 1396 704 1286 694 1162 682
+      C 980 666 784 650 574 638
+      C 484 632 404 628 338 626
+      C 444 638 570 650 714 664
+      C 902 682 1098 700 1298 716
+      C 1364 722 1430 726 1496 728 Z"/>
+    <path id="gear_detail" d="M 1304 808
+      C 1296 842 1292 878 1292 914
+      C 1292 950 1294 984 1300 1018
+      L 1312 1018
+      C 1318 984 1320 950 1320 914
+      C 1320 878 1316 842 1308 808 Z"/>
+  </defs>
 
-    <path stroke-width="16" d="M 1384 454
-      C 1436 420 1476 404 1500 404
-      C 1524 404 1564 420 1616 454
-      C 1642 474 1660 502 1668 542
-      L 1680 686
-      C 1682 726 1680 764 1672 806
-      L 1656 982
-      C 1650 1018 1630 1044 1596 1062
-      L 1550 1086
-      L 1450 1086
-      L 1404 1062
-      C 1370 1044 1350 1018 1344 982
-      L 1328 806
-      C 1320 764 1318 726 1320 686
-      L 1332 542
-      C 1340 502 1358 474 1384 454 Z"/>
-    <path stroke-width="10" d="M 1500 408 L 1500 1082"/>
-    <path stroke-width="10" d="M 1374 834 L 1626 834"/>
+  <g id="aircraft_outline" fill="#000">
+    <use href="#wing_half"/>
+    <use href="#wing_half" transform="matrix(-1 0 0 1 3000 0)"/>
+    <use href="#fuselage_half"/>
+    <use href="#fuselage_half" transform="matrix(-1 0 0 1 3000 0)"/>
+    <path d="M 1460 334
+      C 1462 268 1474 214 1492 176
+      C 1498 164 1510 164 1518 176
+      C 1536 214 1548 268 1550 334 Z"/>
+    <path d="M 1420 170
+      C 1450 166 1478 164 1500 164
+      C 1522 164 1550 166 1580 170
+      L 1580 184
+      C 1550 188 1522 190 1500 190
+      C 1478 190 1450 188 1420 184 Z"/>
+  </g>
 
-    <path stroke-width="14" d="M 1424 634
-      C 1456 620 1480 614 1500 614
-      C 1520 614 1544 620 1576 634"/>
-    <path stroke-width="12" d="M 1436 712
-      C 1470 694 1490 690 1500 690
-      C 1510 690 1530 694 1564 712"/>
+  <g id="prop_spinner" fill="#000">
+    <use href="#prop_blade"/>
+    <use href="#prop_blade" transform="rotate(180 1500 706)"/>
+    <use href="#spinner_half"/>
+    <use href="#spinner_half" transform="matrix(-1 0 0 1 3000 0)"/>
+    <circle cx="1500" cy="708" r="14"/>
+  </g>
 
-    <path stroke-width="14" d="M 1418 1038
-      C 1464 1022 1492 1018 1500 1018
-      C 1508 1018 1536 1022 1582 1038"/>
+  <g id="cabin_windows" fill="#fff">
+    <use href="#windshield_half"/>
+    <use href="#windshield_half" transform="matrix(-1 0 0 1 3000 0)"/>
+  </g>
 
-    <path stroke-width="16" d="M 1378 1082
-      C 1432 1114 1470 1130 1486 1132
-      C 1494 1134 1506 1134 1514 1132
-      C 1530 1130 1568 1114 1622 1082"/>
+  <g id="engine_inlets" fill="#fff">
+    <use href="#inlet_half"/>
+    <use href="#inlet_half" transform="matrix(-1 0 0 1 3000 0)"/>
+  </g>
 
-    <path stroke-width="14" d="M 1246 686 L 1204 800"/>
-    <path stroke-width="14" d="M 1246 686 L 1284 800"/>
-    <path stroke-width="10" d="M 1198 808 L 1292 808"/>
-    <circle cx="1246" cy="846" r="52" stroke-width="12"/>
-    <circle cx="1246" cy="846" r="16" fill="#111"/>
+  <g id="landing_gear" fill="#000">
+    <use href="#main_gear"/>
+    <use href="#main_gear" transform="matrix(-1 0 0 1 3000 0)"/>
+    <use href="#nose_gear"/>
+    <path d="M 1482 1102
+      C 1472 1088 1468 1068 1470 1046
+      C 1474 1008 1488 972 1504 972
+      C 1520 972 1534 1008 1538 1046
+      C 1540 1068 1536 1088 1526 1102 Z"/>
+  </g>
 
-    <path stroke-width="14" d="M 1754 686 L 1716 800"/>
-    <path stroke-width="14" d="M 1754 686 L 1792 800"/>
-    <path stroke-width="10" d="M 1708 808 L 1802 808"/>
-    <circle cx="1754" cy="846" r="52" stroke-width="12"/>
-    <circle cx="1754" cy="846" r="16" fill="#111"/>
-
-    <path stroke-width="14" d="M 1500 1092 L 1500 1146"/>
-    <circle cx="1500" cy="1172" r="38" stroke-width="12"/>
-    <circle cx="1500" cy="1172" r="14" fill="#111"/>
-
-    <path stroke-width="14" d="M 1498 388 L 1498 214"/>
-    <path stroke-width="14" d="M 1498 590 L 1394 584"/>
-    <path stroke-width="14" d="M 1498 590 L 1602 584"/>
-
-    <path stroke-width="8" d="M 176 1058 L 2824 1058" opacity="0.45"/>
+  <g id="optional_detail_lines" fill="#fff">
+    <use href="#cowl_detail_half"/>
+    <use href="#cowl_detail_half" transform="matrix(-1 0 0 1 3000 0)"/>
+    <use href="#wing_detail_half"/>
+    <use href="#wing_detail_half" transform="matrix(-1 0 0 1 3000 0)"/>
+    <use href="#gear_detail"/>
+    <use href="#gear_detail" transform="matrix(-1 0 0 1 3000 0)"/>
+    <path d="M 1492 196
+      L 1492 546
+      L 1508 546
+      L 1508 196 Z"/>
+    <path d="M 1494 792
+      C 1484 866 1482 954 1488 1056
+      L 1502 1056
+      C 1506 952 1506 864 1498 792 Z"/>
+    <path d="M 1484 1100
+      C 1488 1094 1492 1090 1498 1088
+      C 1504 1090 1508 1094 1512 1100
+      L 1512 1124
+      C 1504 1128 1496 1128 1484 1124 Z"/>
   </g>
 </svg>
