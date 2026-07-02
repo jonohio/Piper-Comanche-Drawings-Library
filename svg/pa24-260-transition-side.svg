@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3000" height="1200" viewBox="0 0 3000 1200">
+  <title>Piper PA-24-260 Transition side view</title>
+  <rect width="100%" height="100%" fill="white"/>
+  <g stroke="#111" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke-width="16" d="M 202 630
+      C 242 560 362 518 580 510
+      L 670 508
+      C 744 438 876 394 1098 378
+      L 1622 380
+      C 1874 386 2140 406 2382 440
+      L 2520 280
+      C 2554 242 2612 244 2648 280
+      L 2800 440
+      C 2838 480 2838 544 2794 580
+      C 2718 640 2562 652 2332 654
+      L 1948 660
+      C 1648 666 1360 692 1090 724
+      C 874 748 654 754 446 744
+      C 312 738 236 698 202 630 Z"/>
+
+    <path stroke-width="12" d="M 342 688 C 558 696 792 690 1104 664"/>
+    <path stroke-width="11" d="M 1220 654 C 1530 648 1918 646 2460 646"/>
+    <path stroke-width="11" d="M 2478 646 C 2592 646 2698 648 2790 654"/>
+
+    <path stroke-width="12" d="M 448 560 C 412 600 362 618 282 620"/>
+    <path stroke-width="12" d="M 470 734 C 384 738 314 738 244 732"/>
+
+    <path stroke-width="12" d="M 828 522 L 898 432 L 1110 420 L 1188 500 L 1052 534 L 860 536 Z"/>
+    <path stroke-width="12" d="M 1218 452 L 1548 456 L 1578 528 L 1250 532 Z"/>
+    <path stroke-width="12" d="M 1620 462 L 1732 466 L 1754 528 L 1640 530 Z"/>
+    <path stroke-width="10" d="M 1202 500 L 1228 648"/>
+    <path stroke-width="10" d="M 1572 456 L 1606 642"/>
+
+    <path stroke-width="13" d="M 948 612
+      C 1038 552 1152 530 1292 534
+      C 1390 538 1488 566 1552 608"/>
+    <path stroke-width="12" d="M 952 662
+      C 1102 674 1268 688 1454 704"/>
+    <path stroke-width="12" d="M 982 696
+      C 1198 712 1442 736 1708 772"/>
+
+    <path stroke-width="14" d="M 922 676 L 1110 692"/>
+    <path stroke-width="14" d="M 1028 704 L 1362 736"/>
+    <path stroke-width="14" d="M 1224 722 L 1568 770"/>
+    <path stroke-width="14" d="M 1452 750 L 2010 830"/>
+    <path stroke-width="14" d="M 1716 790 L 2646 956"/>
+
+    <path stroke-width="14" d="M 2390 448 L 2802 448"/>
+    <path stroke-width="10" d="M 2418 468 L 2784 468"/>
+    <path stroke-width="14" d="M 2518 448 L 2674 250"/>
+    <path stroke-width="14" d="M 2674 250 L 2840 440"/>
+    <path stroke-width="10" d="M 2586 310 L 2758 448"/>
+    <path stroke-width="10" d="M 2472 466 L 2862 466"/>
+
+    <path stroke-width="12" d="M 980 628 C 1126 626 1288 632 1456 640"/>
+    <path stroke-width="12" d="M 760 618 C 810 610 860 608 916 610"/>
+
+    <path stroke-width="14" d="M 176 548 L 176 720"/>
+    <path stroke-width="12" d="M 128 564 L 224 564"/>
+    <path stroke-width="12" d="M 126 700 L 226 700"/>
+    <path stroke-width="15" d="M 176 630 L 84 568"/>
+    <path stroke-width="15" d="M 176 630 L 92 692"/>
+    <path stroke-width="15" d="M 176 630 L 176 542"/>
+    <circle cx="176" cy="630" r="18" fill="#111"/>
+    <circle cx="176" cy="630" r="56" stroke-width="12"/>
+
+    <path stroke-width="14" d="M 706 684 L 668 788"/>
+    <path stroke-width="14" d="M 706 684 L 742 788"/>
+    <path stroke-width="10" d="M 660 794 L 752 794"/>
+    <circle cx="706" cy="822" r="56" stroke-width="12"/>
+    <circle cx="706" cy="822" r="16" fill="#111"/>
+
+    <path stroke-width="14" d="M 1442 770 L 1436 878"/>
+    <path stroke-width="10" d="M 1396 792 Q 1432 754 1484 756"/>
+    <circle cx="1436" cy="904" r="62" stroke-width="12"/>
+    <circle cx="1436" cy="904" r="16" fill="#111"/>
+
+    <path stroke-width="8" d="M 520 760 L 2940 984" opacity="0.45"/>
+  </g>
+</svg>
