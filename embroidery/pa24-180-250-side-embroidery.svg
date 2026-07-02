@@ -20,12 +20,14 @@
 
     <path stroke-width="18" d="M 790 526 L 890 442 L 1086 432 L 1164 506 L 1038 536 L 850 538 Z"/>
     <path stroke-width="18" d="M 1206 456 L 1490 460 L 1516 532 L 1232 536 Z"/>
-    <path stroke-width="18" d="M 944 614
-      C 1022 556 1128 532 1258 534
-      C 1348 540 1432 560 1498 594"/>
-    <path stroke-width="18" d="M 1184 710
+    <path stroke-width="18" d="M 954 614
+      C 1032 556 1136 532 1260 534
+      C 1348 540 1428 558 1490 590"/>
+    <path stroke-width="18" d="M 1002 650
+      C 1138 654 1270 660 1404 668"/>
+    <path stroke-width="18" d="M 1202 714
       C 1380 742 1578 778 1776 818"/>
-    <path stroke-width="18" d="M 1460 786
+    <path stroke-width="18" d="M 1492 790
       C 1786 840 2134 904 2592 936"/>
 
     <path stroke-width="18" d="M 2370 450 L 2760 450"/>

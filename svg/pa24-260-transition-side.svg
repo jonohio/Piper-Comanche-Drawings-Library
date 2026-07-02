@@ -31,14 +31,14 @@
     <path stroke-width="10" d="M 1202 500 L 1228 648"/>
     <path stroke-width="10" d="M 1572 456 L 1606 642"/>
 
-    <path stroke-width="13" d="M 958 612
-      C 1040 556 1152 532 1286 534
-      C 1388 538 1482 562 1544 604"/>
-    <path stroke-width="12" d="M 1144 658
-      C 1244 666 1336 678 1422 690"/>
-    <path stroke-width="14" d="M 1218 712
+    <path stroke-width="13" d="M 970 614
+      C 1050 556 1160 532 1288 534
+      C 1386 538 1474 560 1536 600"/>
+    <path stroke-width="12" d="M 1020 650
+      C 1150 652 1290 658 1430 666"/>
+    <path stroke-width="14" d="M 1238 716
       C 1436 748 1648 786 1860 830"/>
-    <path stroke-width="14" d="M 1478 788
+    <path stroke-width="14" d="M 1516 792
       C 1812 846 2198 918 2688 984"/>
 
     <path stroke-width="14" d="M 2390 448 L 2802 448"/>
@@ -48,8 +48,7 @@
     <path stroke-width="10" d="M 2586 310 L 2758 448"/>
     <path stroke-width="10" d="M 2472 466 L 2862 466"/>
 
-    <path stroke-width="12" d="M 972 624 C 1124 624 1294 630 1460 638"/>
-    <path stroke-width="12" d="M 760 614 C 826 606 890 606 956 612"/>
+    <path stroke-width="12" d="M 760 614 C 844 608 914 610 984 618"/>
 
     <path stroke-width="14" d="M 176 548 L 176 720"/>
     <path stroke-width="12" d="M 128 564 L 224 564"/>
